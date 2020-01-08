@@ -1,4 +1,3 @@
-# HELPFUL TERMS
 **Asset**:	An asset is geographic data that has been uploaded to Earth Engine. There are several types of assets:
 * FeatureCollection - A FeatureCollection is a .csv or shapefile data with geolocation data that can display information about its columns on the map.
 * Image - An image with geolocation information so it can be displayed over the section of the map it represents.
