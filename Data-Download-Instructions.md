@@ -17,11 +17,11 @@ SNAP eligibility data is currently how GiveDirectly determines socioeconomic sta
 * Click “I know the dataset or tables” 
 * Select “American Community Survey” from programs
 * Select the 2017 “ACS 5-year estimates” and click “add to your selections” (or 2016 if 2017 is not available)
-* Click “Next”
+&ensp; * Click “Next”
 * Under “Select a geographic type:” select “Block Group” under Census Tract 
 * Under “Select a state:” select state of interest
 * Select a county OR select “All block groups within <State>” and click “Add to your selections”
-* Click ‘Next”
+&ensp; * Click ‘Next”
 * Search for “SNAP” in the search bar
 * Check the box next to “RECEIPT OF FOOD STAMPS/SNAP IN THE PAST 12 MONTHS BY DISABILITY STATUS FOR HOUSEHOLDS”. 
 * This name might change, but we need it to have these 7 columns: geoid, geoid2, geo display label, total, total MOE, total snap, total snap MOE
